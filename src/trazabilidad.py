@@ -11,15 +11,17 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
+from .seguridad import redactar
+
 LOG_PATH = Path(__file__).resolve().parent.parent / "data" / "trazabilidad.jsonl"
 
 
 def registrar(consulta: str, contexto_usado: list[dict], respuesta: str) -> None:
     entrada = {
         "timestamp": datetime.now(timezone.utc).isoformat(),
-        "consulta": consulta,
+        "consulta": redactar(consulta),
         "documentos_recuperados": contexto_usado,
-        "respuesta": respuesta,
+        "respuesta": redactar(respuesta),
     }
     with open(LOG_PATH, "a", encoding="utf-8") as f:
         f.write(json.dumps(entrada, ensure_ascii=False) + "\n")

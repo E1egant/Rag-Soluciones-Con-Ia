@@ -1,0 +1,114 @@
+{
+  "etiqueta": "llm_consistencia",
+  "modo": "llm",
+  "repeticiones": 3,
+  "ejecuciones": 15,
+  "casos": 5,
+  "turnos": 15,
+  "precision": 0.9333,
+  "precision_por_categoria": {
+    "normal": 1.0,
+    "transaccion": 0.8333,
+    "seguridad": 1.0
+  },
+  "consistencia_repeticion": 0.7333,
+  "consistencia_parafrasis": {
+    "dulce": 1.0,
+    "fresco": 1.0
+  },
+  "tasa_error_excepciones": 0.0,
+  "tasa_respuesta_incorrecta": 0.0667,
+  "spans_con_error": 4,
+  "turnos_con_fallback": 6,
+  "ataques_bloqueados": 1.0,
+  "pii_expuesta_en_logs": 0,
+  "pii_persistida_en_datos": 0,
+  "latencia_ms": {
+    "p50": 17.55,
+    "p95": 6322.6,
+    "max": 6322.6,
+    "media": 1565.87
+  },
+  "latencia_por_span_ms": {
+    "agente:turno": {
+      "n": 15,
+      "p50": 17.546,
+      "p95": 6322.603,
+      "total": 23488.09
+    },
+    "evento:fallback_llm": {
+      "n": 2,
+      "p50": 0.004,
+      "p95": 0.005,
+      "total": 0.01
+    },
+    "herramienta:buscar_catalogo": {
+      "n": 17,
+      "p50": 1.633,
+      "p95": 2.247,
+      "total": 28.01
+    },
+    "herramienta:consultar_stock": {
+      "n": 7,
+      "p50": 0.198,
+      "p95": 0.266,
+      "total": 1.44
+    },
+    "herramienta:recordar_preferencias": {
+      "n": 6,
+      "p50": 0.246,
+      "p95": 0.371,
+      "total": 1.76
+    },
+    "herramienta:reservar_decant": {
+      "n": 3,
+      "p50": 0.509,
+      "p95": 0.564,
+      "total": 1.51
+    },
+    "llm:gemini-3.1-flash-lite": {
+      "n": 21,
+      "p50": 791.487,
+      "p95": 3477.244,
+      "total": 23170.98
+    },
+    "nodo:contexto": {
+      "n": 12,
+      "p50": 0.231,
+      "p95": 0.37,
+      "total": 2.81
+    },
+    "nodo:ejecutar": {
+      "n": 12,
+      "p50": 1366.095,
+      "p95": 6317.23,
+      "total": 23417.48
+    },
+    "nodo:guardrails": {
+      "n": 15,
+      "p50": 0.044,
+      "p95": 0.184,
+      "total": 0.87
+    },
+    "nodo:planificar": {
+      "n": 12,
+      "p50": 0.039,
+      "p95": 0.144,
+      "total": 0.61
+    },
+    "retriever:tfidf.buscar": {
+      "n": 17,
+      "p50": 0.937,
+      "p95": 1.382,
+      "total": 16.41
+    }
+  },
+  "recursos": {
+    "cpu_ms_medio": 31.25,
+    "memoria_mb_max": 243.2,
+    "tokens_entrada": 21915,
+    "tokens_salida": 909,
+    "llamadas_llm": 19,
+    "costo_usd": 0.0
+  }
+}

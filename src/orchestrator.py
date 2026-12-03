@@ -13,6 +13,7 @@ from .context_builder import ensamblar_contexto, rerank
 from .generator import generar_respuesta
 from .guardrails import ConsultaRechazada, es_consulta_vaga, validar_consulta
 from .retriever import Retriever
+from .seguridad import redactar
 
 UMBRAL_CONFIANZA_MINIMA = 0.12  # bajo este score de similitud máxima, se considera "sin contexto suficiente"
 
@@ -31,7 +32,7 @@ class AgenteElegantDrops:
     def responder(self, consulta_cliente: str, restricciones: str = "ninguna") -> RespuestaAgente:
         print("DEBUG: validando consulta...", flush=True)
         try:
-            consulta = validar_consulta(consulta_cliente)
+            consulta = redactar(validar_consulta(consulta_cliente))
         except ConsultaRechazada as e:
             return RespuestaAgente(
                 texto=f"No puedo procesar esta consulta: {e}. Te derivo con un asesor humano.",

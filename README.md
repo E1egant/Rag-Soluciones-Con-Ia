@@ -9,6 +9,12 @@ y controles de seguridad.
 - **Presentación:** `docs/presentacion_ep3.pptx`
 - **Evidencia:** `docs/evidencia_pruebas.txt`, `docs/capturas/`, `data/evaluacion/`
 
+## Evaluación Final Transversal
+
+- Código completo en notebook (Jupyter/Colab): `notebooks/EFT_Elegant_Drops.ipynb`
+- Presentación: `docs/presentacion_eft.pptx` · Guía: `docs/GUIA_DEFENSA_EFT.md`
+- Revisión de la rúbrica: `docs/CHECKLIST_EFT.md`
+
 ## Instalación
 
 Probado con Python 3.14 en Windows.
@@ -31,7 +37,7 @@ Uso del dashboard con el LLM activo: **[GUIA_DASHBOARD.md](GUIA_DASHBOARD.md)**.
 
 | Qué | Comando |
 |---|---|
-| Pruebas (72) | `python -m pytest tests/ -v` |
+| Pruebas (73) | `python -m pytest tests/ -v` |
 | Dashboard | `streamlit run dashboard.py` → http://localhost:8501 |
 | Chat (genera registros "en vivo") | `python main.py` |
 | Un turno | `python main.py "quiero reservar Born In Roma 5ml" ana` |

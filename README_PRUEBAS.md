@@ -29,7 +29,7 @@ Si ya tienes un `.env` con tu clave, **no ejecutes `copy`**: lo sobrescribe.
 python -m pytest tests/ -v
 ```
 
-Resultado esperado: **72 passed** (puede aparecer una advertencia de LangGraph sobre
+Resultado esperado: **73 passed** (puede aparecer una advertencia de LangGraph sobre
 `create_react_agent`).
 
 | Archivo | Qué comprueba |
@@ -170,7 +170,7 @@ proyecto, `gemini-3.6-flash` devolvió 504.
 
 ## 7. Revisión antes de presentar
 
-- [ ] 72 pruebas aprobadas.
+- [ ] 73 pruebas aprobadas.
 - [ ] Demo del paso 3 completa.
 - [ ] Dashboard abre y muestra las fuentes.
 - [ ] Probado el modo LLM, si se va a mostrar.

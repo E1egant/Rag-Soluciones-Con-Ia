@@ -56,3 +56,11 @@ def test_agente_deriva_a_humano_ante_consulta_sin_contexto():
 if __name__ == "__main__":
     import pytest
     raise SystemExit(pytest.main([__file__, "-v"]))
+
+
+def test_trazabilidad_no_persiste_datos_personales(tmp_path, monkeypatch):
+    from src import trazabilidad
+
+    monkeypatch.setattr(trazabilidad, "LOG_PATH", tmp_path / "t.jsonl")
+    trazabilidad.registrar("mi correo es ana@example.com", [], "anotado ana@example.com")
+    assert "ana@example.com" not in (tmp_path / "t.jsonl").read_text(encoding="utf-8")
