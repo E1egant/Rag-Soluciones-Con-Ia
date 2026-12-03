@@ -12,6 +12,7 @@ y controles de seguridad.
 ## Evaluación Final Transversal
 
 - Código completo en notebook (Jupyter/Colab): `notebooks/EFT_Elegant_Drops.ipynb`
+- Informe (borrador, con textos en amarillo por completar): `docs/informe_eft.docx` y `.pdf`
 - Presentación: `docs/presentacion_eft.pptx` · Guía: `docs/GUIA_DEFENSA_EFT.md`
 - Revisión de la rúbrica: `docs/CHECKLIST_EFT.md`
 

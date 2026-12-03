@@ -44,7 +44,7 @@ No es una predicción de nota.
 |---|---|
 | Informe académico con referencias, diagramas y tablas | Listo (9 páginas, `docs/informe_eft.docx`) |
 | Informe en PDF | Re-exportar después de completar lo amarillo |
-| Código en Jupyter/Colab | Listo: `notebooks/EFT_Elegant_Drops.ipynb`, ejecutado completo en una carpeta limpia (Windows). **Falta probarlo en Colab** |
+| Código en Jupyter/Colab | Listo: `notebooks/EFT_Elegant_Drops.ipynb`, ejecutado completo en Windows y en Colab (modo sin clave) |
 | Prototipo funcional y dashboard para la defensa | Listo |
 | Presentación | Listo: `docs/presentacion_eft.pptx` |
 | Declaración y cita del uso de IA | Listo (informe 6); revisar que refleje lo que hicieron |
@@ -57,6 +57,6 @@ No es una predicción de nota.
 ## Comprobaciones ejecutadas
 
 - `python -m pytest tests -q`: 73 aprobadas.
-- Notebook completo sin clave de API: pruebas, agente, evaluación, análisis y dashboard (HTTP 200).
+- Notebook completo sin clave de API, en Windows y en Colab: 73 pruebas, agente, evaluación, análisis y dashboard.
 - Evaluación: precisión 97,0 % (33 casos × 5) y 66,7 % en validación (12 casos).
 - Corrida repetida con LLM: `data/evaluacion/llm_consistencia` (6 de 15 turnos con respaldo).
